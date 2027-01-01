@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "world.tracewind/public-tenders",
+  "title": "Tracewind Global Public CCTV & Security Tenders",
+  "description": "Read-only daily-updated public-sector CCTV, video surveillance, BWC, ALPR, and digital-evidence procurement notices across the US, Europe (EU 27 + UK), Canada, Australia, and Singapore.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tracewind.world/tenders/mcp/",
+  "repository": {
+    "url": "https://github.com/tracewind-world/tracewind-tenders-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tracewind.world/mcp"
+    }
+  ]
+}
